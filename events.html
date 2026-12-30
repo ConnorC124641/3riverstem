@@ -28,7 +28,6 @@
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
 
-    <!-- Header -->
     <header class="bg-white border-b-4 border-brandOrange py-12 px-4 text-center shadow-sm relative overflow-hidden">
         <div class="absolute top-4 left-4 z-20">
             <a href="index.html" class="block opacity-90 hover:opacity-100 transition-opacity">
@@ -42,14 +41,12 @@
                 Past Events
             </h1>
 
-            <!-- Presentation Slides Button -->
             <div class="mt-4 mb-6">
                 <a href="https://docs.google.com/presentation/d/1UJKtzW4rIz1-CnyyAdp7sYQvHqBaR-aXrdaN7cqnVG8/edit?slide=id.g3e8ed577f26_0_0#slide=id.g3e8ed577f26_0_0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrangeHover text-white text-xs sm:text-sm font-black uppercase tracking-wider py-3 px-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-200 transform hover:-translate-y-0.5">
                     <i class="fa-solid fa-file-powerpoint text-base"></i> View Info Session Slides
                 </a>
             </div>
 
-            <!-- Camp Recap Announcement -->
             <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 mt-6 mb-8 text-left max-w-3xl mx-auto shadow-xs">
                 <p class="text-base sm:text-lg font-bold text-brandNavy mb-3">
                     The Three Rivers STEM & Beyond Summer Camp has officially come to a successful close!
@@ -86,9 +83,7 @@
         </div>
     </header>
 
-    <!-- Past Events List -->
     <main class="max-w-5xl mx-auto py-12 px-4 space-y-10 flex-grow">
-        <!-- Upcoming Events Section -->
         <section class="mb-12">
             <div class="flex items-center gap-3 mb-6">
                 <span class="bg-brandOrange text-white text-xs font-black px-3 py-1 rounded-full uppercase tracking-widest shadow-sm">
@@ -99,11 +94,9 @@
                 </h2>
             </div>
 
-            <!-- Mt. Lebanon Info Session Card -->
             <article class="bg-gradient-to-br from-orange-50/60 via-white to-slate-50 rounded-2xl border-2 border-brandOrange shadow-md overflow-hidden grid grid-cols-1 md:grid-cols-12 gap-6 p-6 sm:p-8 items-center relative">
                 
                 <div class="md:col-span-5 flex flex-col items-center justify-center">
-                    <!-- Replace 'flyer.png' with your actual flyer/QR code image path -->
                     <img src="flyer.png" alt="Mt. Lebanon Info Session Flyer & RSVP QR Code" class="w-full max-w-xs h-auto rounded-xl object-cover border border-slate-200 shadow-sm">
                     <p class="text-[11px] text-slate-400 font-bold uppercase tracking-wider mt-2 text-center">Scan QR code on flyer to RSVP</p>
                 </div>
@@ -144,13 +137,47 @@
             </article>
         </section>
 
-        <!-- Divider Line -->
         <div class="relative py-4 flex items-center justify-center">
             <div class="border-t border-slate-200 w-full"></div>
             <span class="bg-slate-50 px-4 text-xs font-black uppercase tracking-widest text-slate-400 absolute">Past Events Archive</span>
         </div>
 
-        <!-- Event 0: CMWMC 1st Place -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden p-6 space-y-6">
+            <div class="space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brandOrange bg-orange-50 px-2.5 py-1 rounded border border-brandOrange/10 inline-block">
+                    Competition Recap
+                </span>
+                <h2 class="text-2xl font-black text-brandNavy">
+                    Harvard-MIT Mathematics Tournament (HMMT)
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Our team placed 26th out of 125+ ranked teams at the Harvard-MIT Mathematics Tournament (HMMT), one of the largest and most prestigious high school math competitions in the country. Our students also finished in the top 50 individual total and top 20 in HMMT's General Round.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img src="HMMT2.JPG" alt="HMMT event photo 2" class="w-full h-64 rounded-xl object-cover border border-slate-100 shadow-xs">
+                <img src="HMMT1.jpeg" alt="HMMT event photo 1" class="w-full h-64 rounded-xl object-cover border border-slate-100 shadow-xs" style="object-position: 50% 90%;">
+            </div>
+        </article>
+
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden p-6 space-y-6">
+            <div class="space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brandOrange bg-orange-50 px-2.5 py-1 rounded border border-brandOrange/10 inline-block">
+                    November 2026
+                </span>
+                <h2 class="text-2xl font-black text-brandNavy">
+                    November Info Session
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Highlights from our November info session covering STEM enrichment pathways, competition prep, and upcoming local programs.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img src="InfoNov1.jpeg" alt="November Info Session photo 1" class="w-full h-64 rounded-xl object-cover border border-slate-100 shadow-xs">
+                <img src="InfoNov2.jpeg" alt="November Info Session photo 2" class="w-full h-64 rounded-xl object-cover border border-slate-100 shadow-xs">
+            </div>
+        </article>
+
         <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden p-6 space-y-6">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                 <div class="md:col-span-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-3">
@@ -179,7 +206,6 @@
             </div>
         </article>
 
-        <!-- Event 1: In-Person Workshop: Day 1&2 -->
         <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 gap-6 p-6 items-center">
             <div class="md:col-span-5">
                 <img src="image8.jpeg" alt="In-Person Workshop and Chess Tournament" class="w-full h-auto rounded-xl object-cover border border-slate-100 shadow-xs">
@@ -197,7 +223,6 @@
             </div>
         </article>
 
-        <!-- Event 2: Python Introduction -->
         <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 gap-6 p-6 items-center">
             <div class="md:col-span-5 md:order-2">
                 <img src="image2.png" alt="Introduction to Python Session" class="w-full h-auto rounded-xl object-cover border border-slate-100 shadow-xs">
@@ -215,7 +240,6 @@
             </div>
         </article>
 
-        <!-- Event 3: Math Triangles & Evolution -->
         <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 gap-6 p-6 items-center">
             <div class="md:col-span-5">
                 <img src="image0.jpeg" alt="Math Triangles and Evolution Workshop" class="w-full h-auto rounded-xl object-cover border border-slate-100 shadow-xs">
@@ -233,7 +257,6 @@
             </div>
         </article>
 
-        <!-- Event 4: Chemistry & Coding Game -->
         <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 gap-6 p-6 items-center">
             <div class="md:col-span-5 md:order-2">
                 <img src="image1.jpeg" alt="Chemistry and Coding Game Final Day" class="w-full h-auto rounded-xl object-cover border border-slate-100 shadow-xs">
@@ -251,7 +274,6 @@
             </div>
         </article>
 
-        <!-- Event 5: Summer Info Session -->
         <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden p-6 space-y-6">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                 <div class="md:col-span-5">
@@ -270,7 +292,6 @@
                 </div>
             </div>
 
-            <!-- Image Gallery (info1 through info8) -->
             <div class="pt-4 border-t border-slate-100">
                 <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3">Event Gallery</p>
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -288,7 +309,6 @@
 
     </main>
 
-    <!-- Footer -->
     <footer class="bg-brandNavy text-white py-8 px-4 border-t border-slate-800 mt-auto">
         <div class="max-w-4xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-center md:text-left">
             <div class="font-bold tracking-wider uppercase text-brandOrange flex items-center gap-2">
